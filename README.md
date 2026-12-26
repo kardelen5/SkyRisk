@@ -12,7 +12,7 @@ SkyRisk/
 │   └── evaluation.py                                       # Ortak 5 katlı StratifiedKFold ve metrik hesaplama
 ├── notebooks/
 │   ├── ortak_kodlar.ipynb                                  # Ortak veri sözlüğü, EDA ve kilitli bölme üretimi
-│   ├── KardelenNurKargacı_23040101024_SkyRisk_FET445.ipynb # Kardelen bireysel öznitelik seçimi ve modelleme
+│   ├── KardelenNurKargaci_23040101024_SkyRisk_FET445.ipynb # Kardelen bireysel öznitelik seçimi ve modelleme
 │   └── SelenAkdik_23040101043_SkyRisk_FET445.ipynb         # Selen bireysel öznitelik seçimi ve modelleme
 ├── outputs/
 │   ├── veri_sozlugu.csv                                    # 66 değişkenlik tam veri sözlüğü
