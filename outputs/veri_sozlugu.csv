@@ -1,0 +1,67 @@
+﻿Değişken Adı,Açıklama,Tür,Birim / Kategoriler,Eksik (%),Rol
+Record ID,Kayıt kimlik numarası,sayısal (kimlik),Benzersiz kayıt no,0.0,Kimlik (Dışarıda bırakılan)
+Incident Year,Çarpışmanın gerçekleştiği yıl,tarih,Yıl (1990–2015),0.0,Öznitelik
+Incident Month,Çarpışmanın gerçekleştiği ay,tarih,Ay (1–12),0.0,Öznitelik
+Incident Day,Çarpışmanın gerçekleştiği gün,tarih,Gün (1–31),0.0,Öznitelik
+Operator ID,Havayolu / işletmeci kodu,kategorik (kimlik),ICAO işletmeci kodu,0.0,Kimlik (Dışarıda bırakılan)
+Operator,Havayolu / işletmeci adı,kategorik,"İşletmeci adları (533 tekil; örn: UNKNOWN, BUSINESS, SOUTHWEST AIRLINES)",0.0,Öznitelik
+Aircraft,Uçak modeli (tam ad),kategorik,"Uçak adı (656 tekil; örn: UNKNOWN, B-737-300, B-737-700)",0.0,Öznitelik
+Aircraft Type,"Uçak sınıfı (A: Uçak, B: Helikopter vb.)",kategorik,"Sınıf kodları (3 tekil; örn: A, B, J)",23.57,Öznitelik
+Aircraft Make,Uçak üreticisi kodu,kategorik,"Üretici kodları (95 tekil; örn: 148, 04A, 583)",24.73,Öznitelik
+Aircraft Model,Uçak model kodu,kategorik,"Model kodları (63 tekil; örn: 24, 10, 3)",29.67,Öznitelik
+Aircraft Mass,Uçak ağırlık sınıfı (1: ≤2.250 kg ... 5: >272.000 kg),sıralı,"1–5 ağırlık sınıfı (5 tekil; örn: 4.0, 3.0, 2.0)",26.87,Öznitelik
+Engine Make,Motor üreticisi kodu,kategorik,"Üretici kodları (34 tekil; örn: 10.0, 34.0, 22.0)",29.1,Öznitelik
+Engine Model,Motor model kodu,kategorik,"Model kodları (64 tekil; örn: 1, 10, 4)",29.93,Öznitelik
+Engines,Uçaktaki toplam motor sayısı,sayısal,"Adet | aralık: [1, 4]",26.86,Öznitelik
+Engine Type,"Motor tipi (A: Piston, C: Turbojet, D: Turbofan vb.)",kategorik,"Motor tipi kodları (9 tekil; örn: D, C, A)",26.89,Öznitelik
+Engine1 Position,1. motorun uçaktaki konumu,kategorik,"Konum kodları (8 tekil; örn: 1, 5, 4)",27.52,Öznitelik
+Engine2 Position,2. motorun uçaktaki konumu,kategorik,"Konum kodları (7 tekil; örn: 1.0, 5.0, 4.0)",31.81,Öznitelik
+Engine3 Position,3. motorun uçaktaki konumu,kategorik,"Konum kodları (5 tekil; örn: 5, 1, 4)",93.3,Öznitelik
+Engine4 Position,4. motorun uçaktaki konumu,kategorik,"Konum kodları (4 tekil; örn: 1.0, 4.0, 5.0)",98.22,Öznitelik
+Airport ID,Havalimanı kodu,kategorik (kimlik),ICAO havalimanı kodu,0.0,Kimlik (Dışarıda bırakılan)
+Airport,Havalimanı adı,kategorik,"Havalimanı adları (2226 tekil; örn: UNKNOWN, DENVER INTL AIRPORT, DALLAS/FORT WORTH INTL ARPT)",0.17,Öznitelik
+State,Olayın gerçekleştiği eyalet,kategorik,"Eyalet kodları (62 tekil; örn: TX, CA, FL)",12.62,Öznitelik
+FAA Region,FAA idari bölgesi,kategorik,"Bölge kodları (15 tekil; örn: ASO, AEA, AGL)",10.86,Öznitelik
+Warning Issued,Pilotlara yaban hayatı uyarısı verilip verilmediği,kategorik,"Y / N (4 tekil; örn: N, Y, n)",56.11,Öznitelik
+Flight Phase,"Çarpışma anındaki uçuş fazı (iniş, kalkış, yaklaşma vb.)",kategorik,"Uçuş fazları (12 tekil; örn: APPROACH, TAKEOFF RUN, LANDING ROLL)",31.76,Öznitelik
+Visibility,Günün saatine göre görüş durumu,kategorik,"Day, Night, Dusk, Dawn (5 tekil; örn: DAY, NIGHT, DUSK)",36.86,Öznitelik
+Precipitation,Hava yağış durumu,kategorik,"None, Rain, Fog, Snow vb. (8 tekil; örn: NONE, RAIN, FOG)",49.27,Öznitelik
+Height,Çarpışma anındaki yerden yükseklik (AGL),sayısal,"Feet (ft) | aralık: [0, 31300]",40.45,Öznitelik
+Speed,Çarpışma anındaki hava hızı (IAS),sayısal,"Knot (kt) | aralık: [0, 2500]",59.07,Öznitelik
+Distance,Havalimanına olan yatay uzaklık,sayısal,"Deniz mili (NM) | aralık: [0, 150]",42.73,Öznitelik
+Species ID,Çarpılan türün FAA kodu,kategorik (kimlik),Tür kodu,0.0,Kimlik (Dışarıda bırakılan)
+Species Name,Çarpılan hayvan türünün adı,kategorik,"Tür adları (715 tekil; örn: UNKNOWN MEDIUM BIRD, UNKNOWN SMALL BIRD, MOURNING DOVE)",0.05,Öznitelik
+Species Quantity,Çarpılan hayvan sayısı aralığı,sıralı,"1, 2-10, 11-100, Over 100 (4 tekil; örn: 1, 2-10, 11-100)",2.57,Öznitelik
+Flight Impact,"Çarpışma sonrası uçuşa etkisi (iptal, acil iniş vb.)",kategorik,"Olay sonrası sonuç (6 tekil; örn: NONE, PRECAUTIONARY LANDING, OTHER)",42.87,Dışarıda bırakılan (Hedef sızıntısı)
+Fatalities,Olaydaki can kaybı sayısı,sayısal,"Kişi sayısı | aralık: [0, 8]",99.68,Dışarıda bırakılan (Hedef sızıntısı)
+Injuries,Olaydaki yaralı sayısı,sayısal,"Kişi sayısı | aralık: [1, 100]",99.87,Dışarıda bırakılan (Hedef sızıntısı)
+Aircraft Damage,Uçakta yapısal hasar oluşup oluşmadığı,ikili,"0: Hasar Yok, 1: Hasar Var",0.0,Hedef
+Radome Strike,Radom (burun konisi) bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Radome Damage,Radom (burun konisi) bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Windshield Strike,Ön cam bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Windshield Damage,Ön cam bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Nose Strike,Burun bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Nose Damage,Burun bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Engine1 Strike,1. motor bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Engine1 Damage,1. motor bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Engine2 Strike,2. motor bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Engine2 Damage,2. motor bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Engine3 Strike,3. motor bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Engine3 Damage,3. motor bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Engine4 Strike,4. motor bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Engine4 Damage,4. motor bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Engine Ingested,Hayvanın motora girip girmediği,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Propeller Strike,Pervane bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Propeller Damage,Pervane bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Wing or Rotor Strike,Kanat veya rotor bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Wing or Rotor Damage,Kanat veya rotor bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Fuselage Strike,Gövde bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Fuselage Damage,Gövde bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Landing Gear Strike,İniş takımı bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Landing Gear Damage,İniş takımı bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Tail Strike,Kuyruk bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Tail Damage,Kuyruk bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Lights Strike,Işıklar bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Lights Damage,Işıklar bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
+Other Strike,Diğer parça bölgesine çarpma göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Öznitelik
+Other Damage,Diğer parça bölgesinde hasar göstergesi,ikili,"0: Hayır, 1: Evet",0.0,Dışarıda bırakılan (Hedef sızıntısı)
